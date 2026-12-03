@@ -243,6 +243,18 @@
     stroke-linejoin: round;
   }
 
+  .dl-row {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 26px;
+  }
+
+  .dl-row .dl-btn { margin-top: 0; }
+
   .dl-note {
     display: block;
     margin-top: 9px;
@@ -1303,6 +1315,7 @@
 
   /* -- RESPONSIVE -- */
   @media (max-width: 768px) {
+    .scroll-cue { display: none; }
     .section { padding: 44px 26px; }
     .competency-grid { grid-template-columns: 1fr 1fr; }
     .kpi-strip, .product-grid, .cert-tools-grid { grid-template-columns: 1fr; }
@@ -1352,11 +1365,17 @@
       LinkedIn Profile
     </a>
   </div>
-  <a class="dl-btn" href="Girish_Panicker_Resume.pdf" download>
-    <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-    Download Resume (PDF)
-  </a>
-  <span class="dl-note">2 pages &middot; A4 &middot; updated October 2026</span>
+  <div class="dl-row">
+    <a class="dl-btn" href="Girish_Panicker_Resume.pdf" download>
+      <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Download Resume (PDF)
+    </a>
+    <a class="dl-btn" href="Girish_Panicker_Cover_Letter.pdf" download>
+      <svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      Download Cover Letter (PDF)
+    </a>
+  </div>
+  <span class="dl-note">Resume 2 pages &middot; Cover letter 1 page &middot; A4 &middot; updated December 2026</span>
   <div class="scroll-cue">
     <span>Scroll</span>
     <div class="scroll-line"></div>
